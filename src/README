@@ -1,0 +1,11 @@
+For these datasets, from what I can tell,
+the Silhouette Coefficient is a better index to use and provides more accurate and
+descriptive results than what the Calinski-H Index provides.
+I don't know if its my code (I checked A LOT) or just a characteristic of
+the CH index, but the best value likely ended up being at k = 2 or 3 clusters
+even for the larger data sets.
+The Index may be better for much larger and real life data sets,
+but for this project, I would pick the Silhouette Index.
+As it provided more reasonable insight into the best k clusters to use
+for each index, it didn't have a strange pattern like CH, and had higher
+values at higher k clusters for some of the larger datasets.
